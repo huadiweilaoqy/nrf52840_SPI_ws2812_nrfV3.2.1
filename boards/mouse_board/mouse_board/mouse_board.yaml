@@ -1,0 +1,10 @@
+identifier: mouse_board/nrf52840
+name: mouse_board
+vendor: mouse_board
+type: mcu
+arch: arm
+ram: 256
+flash: 1024
+toolchain:
+  - zephyr
+supported: []

@@ -1,0 +1,5 @@
+board:
+  name: mouse_board
+  vendor: mouse_board
+  socs:
+    - name: nrf52840

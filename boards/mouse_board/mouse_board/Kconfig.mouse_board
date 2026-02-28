@@ -1,0 +1,2 @@
+config BOARD_MOUSE_BOARD
+	select SOC_NRF52840_QFAA
